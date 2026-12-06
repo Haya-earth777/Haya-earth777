@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1000&color=BDBDBD&center=true&vCenter=true&width=560&lines=Rails+%C3%97+React+%C3%97+TypeScript;Leading+new+feature+development;Pairing+with+AI+every+day" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1000&color=BDBDBD&center=true&vCenter=true&width=560&lines=Leading+new+feature+development;Pairing+with+AI+every+day" alt="typing" />
 </p>
 
 <p align="center">
